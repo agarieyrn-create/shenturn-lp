@@ -33,3 +33,10 @@
 .x-water{overflow:hidden}
 .x-water i{position:absolute;bottom:-16px;border-radius:50%;border:1.5px solid rgba(255,255,255,.95);background:rgba(255,255,255,.35);box-shadow:0 0 0 .5px rgba(60,90,80,.25);animation:xRise linear infinite}
 @keyframes xRise{to{transform:translateY(-330px) translateX(8px)}}
+/* 素材（説明と香りの切り替えを1つにまとめた） */
+.x-ing{background:#eef3e2}
+.x-ing .x-grid{margin-top:40px}
+.x-photo{display:block;width:100%;aspect-ratio:12/5;object-fit:cover;margin-top:56px}
+@media(max-width:820px){.x-photo{aspect-ratio:3/2;margin-top:40px}}
+.x-ing.x-sec{padding:128px 0}
+@media(max-width:820px){.x-ing.x-sec{padding:80px 0}}
