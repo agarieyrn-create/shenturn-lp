@@ -138,6 +138,14 @@ footer{padding:36px 0;font-size:12px;color:var(--mute)}
   .ingredients .row{grid-template-columns:90px 1fr}
   .macro .cap{bottom:24px}
 }
+/* Additional editorial photographs */
+.portfolio-scenes{margin-top:clamp(38px,7vw,88px)}
+.portfolio-scenes h3{margin:0 0 20px;font-size:clamp(19px,3vw,26px)}
+.portfolio-scenes-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,3vw,32px)}
+.portfolio-scenes-grid figure{margin:0;min-width:0}
+.portfolio-scenes-grid figure img{display:block;width:100%;aspect-ratio:2.25;height:auto;object-fit:cover}
+.portfolio-scenes-grid figcaption{padding-top:10px;font-size:14px}
+@media(max-width:600px){.portfolio-scenes-grid{grid-template-columns:1fr;gap:20px}}
 </style>
 <link rel="stylesheet" href="motion.css">
 <link rel="preload" as="image" href="images/hero.webp">
@@ -239,6 +247,14 @@ a.pf-home{font:500 13px/1.5 system-ui,sans-serif;text-decoration:underline;text-
           <li><b>食事の前</b><span>香りで口の中を整えてから、食卓へ。</span></li>
           <li><b>夜の読書や、ひとり時間</b><span>甘くないので、遅い時間でも重くなりません。</span></li>
         </ul>
+      </div>
+    </div>
+    <div class="wrap portfolio-scenes">
+      <h3>柑橘の香りを楽しむ、3つの場面</h3>
+      <div class="portfolio-scenes-grid">
+        <figure><img src="images/portfolio-breakfast.webp" alt="朝の食卓に添えた柑橘入りの透明な炭酸水" width="960" height="418" loading="lazy" decoding="async"><figcaption>食卓に添える</figcaption></figure>
+        <figure><img src="images/portfolio-citrus.webp" alt="透明な炭酸水の上でゆずの皮をひねる手元" width="960" height="417" loading="lazy" decoding="async"><figcaption>香りをひと足し</figcaption></figure>
+        <figure><img src="images/portfolio-reading.webp" alt="読書灯のそばの本と柑橘入りの炭酸水" width="960" height="418" loading="lazy" decoding="async"><figcaption>本を開く夜に</figcaption></figure>
       </div>
     </div>
   </section>
